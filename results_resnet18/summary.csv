@@ -1,0 +1,4 @@
+data,fraction,head,val_AUC_mean,val_AUC_std,AUC_mean,AUC_std,ACC_mean,ACC_std,Sensitivity_mean,Sensitivity_std,Specificity_mean,Specificity_std
+breastmnist,1.0,linear,0.972,0.008,0.939,0.012,0.88,0.028,0.887,0.03,0.84,0.052
+bloodmnist,1.0,linear,1.0,0.0,0.999,0.0,0.99,0.001,,,,
+pneumoniamnist,1.0,linear,0.999,0.001,0.923,0.012,0.916,0.009,0.995,0.004,0.787,0.034
