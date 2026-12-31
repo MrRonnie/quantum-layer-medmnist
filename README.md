@@ -11,6 +11,7 @@ A simulated eight-qubit circuit is added to a linear classifier on the features 
 | `get_data.py` | Downloads the MedMNIST files and resumes broken downloads |
 | `run_experiments.py` | Quantum circuit, classification heads, training and statistics |
 | `run_resnet18.py` | ResNet-18 comparison |
+| `extra_checks.py` | t intervals, linear + cosine against linear, and the similar-image checks |
 | `results_main/` | Main experiment (fine-tuned ViT-B/16) |
 | `results_resnet18/` | ResNet-18 comparison |
 | `results_small_data/` | Training-set size experiment (frozen DINO ViT-B/16) |
@@ -78,6 +79,9 @@ python run_resnet18.py
 
 # 4. Training-set size experiment
 python run_experiments.py --data breastmnist bloodmnist pneumoniamnist --out results_small_data
+
+# 5. Extra checks reported in the paper (needs the output of step 2)
+python extra_checks.py
 ```
 
 The scripts write into the result folders and replace the CSV files there, so copy them first if you want to compare. Pretrained weights are downloaded automatically by `timm`. Image features and predictions are saved as `.npz` files and are not included in this repository. Small numerical differences can occur on other hardware.
